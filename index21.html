@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Stacy!</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="hearts">
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+        <span>♥</span>
+    </div>
+
+    <main class="card">
+        <div class="cake">🎂</div>
+
+        <p class="small-text">A little birthday message for</p>
+
+        <h1>Stacy</h1>
+
+        <p class="message">
+            Happy Birthday! 💗
+            <br><br>
+            I hope this day brings you lots of happiness,
+            beautiful moments and people who make you smile.
+            You deserve the best.
+        </p>
+
+        <button onclick="showMessage()">Click me 🎁</button>
+
+        <p id="secret" class="secret">
+            ✨ You're truly special. Have the most amazing birthday! ✨
+        </p>
+    </main>
+
+    <script>
+        function showMessage() {
+            document.getElementById("secret").classList.add("show");
+        }
+    </script>
+
+</body>
+</html>
